@@ -1,32 +1,32 @@
 # Tmdb Hosts Start
-3.174.193.129               tmdb.org
-3.174.193.26                api.tmdb.org
-3.165.148.7                 files.tmdb.org
-18.66.118.15                themoviedb.org
-3.173.182.112               api.themoviedb.org
-18.66.118.28                www.themoviedb.org
-18.66.118.23                auth.themoviedb.org
-79.127.134.228              image.tmdb.org
-79.127.134.228              images.tmdb.org
-44.215.137.99               imdb.com
-3.174.194.92                www.imdb.com
-3.174.194.92                secure.imdb.com
-3.174.194.92                s.media-imdb.com
+52.85.129.92                tmdb.org
+3.175.34.24                 api.tmdb.org
+3.169.173.123               files.tmdb.org
+3.169.173.22                themoviedb.org
+3.169.173.60                api.themoviedb.org
+3.169.173.22                www.themoviedb.org
+99.86.101.120               auth.themoviedb.org
+169.150.249.162             image.tmdb.org
+143.244.50.91               images.tmdb.org
+98.82.155.134               imdb.com
+143.204.0.36                www.imdb.com
+52.84.161.224               secure.imdb.com
+52.84.161.224               s.media-imdb.com
 98.82.155.134               us.dd.imdb.com
-3.174.194.92                www.imdb.to
+52.84.161.224               www.imdb.to
 98.82.155.134               origin-www.imdb.com
-90.244.157.209              ia.media-imdb.com
-18.165.151.106              thetvdb.com
-3.174.199.81                api.thetvdb.com
+3.163.27.205                ia.media-imdb.com
+52.85.138.81                thetvdb.com
+13.33.163.76                api.thetvdb.com
 151.101.41.16               f.media-amazon.com
-3.162.20.7                  imdb-video.media-imdb.com
+18.161.6.108                imdb-video.media-imdb.com
 148.113.196.166             webservice.fanart.tv
-104.26.13.126               images.fanart.tv
+104.26.12.126               images.fanart.tv
 158.69.209.125              assets.fanart.tv
 172.67.74.146               fanart.tv
 104.20.13.80                api.trakt.tv
 104.20.14.80                trakt.tv
-# Update time: 2026-12-27T09:11:00+08:00
+# Update time: 2026-12-28T00:48:07+08:00
 # IPv4 Update url: https://raw.githubusercontent.com/tangyuanpro/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
 # IPv6 Update url: https://raw.githubusercontent.com/tangyuanpro/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
 # Star me: https://github.com/cnwikee/CheckTMDB
