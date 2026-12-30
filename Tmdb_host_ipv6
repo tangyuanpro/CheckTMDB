@@ -1,20 +1,20 @@
 # Tmdb Hosts Start
-2600:9000:26bd:b200:10:db24:6940:93a1              tmdb.org
-2600:9000:2464:8800:10:fb02:4000:93a1              api.tmdb.org
-2600:9000:2027:ec00:5:da10:7440:93a1               files.tmdb.org
-2600:9000:2027:3000:e:5373:440:93a1                themoviedb.org
-2600:9000:2464:de00:c:174a:c400:93a1               api.themoviedb.org
-2600:9000:2027:1400:e:5373:440:93a1                www.themoviedb.org
-2600:9000:20a4:9e00:16:e4a1:eb00:93a1              auth.themoviedb.org
-2400:52e0:1a00::940:1                              image.tmdb.org
-2400:52e0:1a00::940:1                              images.tmdb.org
-2a04:4e42:a::272                                   ia.media-imdb.com
+2600:9000:25e8:6800:10:db24:6940:93a1              tmdb.org
+2600:9000:2394:7c00:10:fb02:4000:93a1              api.tmdb.org
+2600:9000:2062:a00:5:da10:7440:93a1                files.tmdb.org
+2600:9000:25e8:4e00:e:5373:440:93a1                themoviedb.org
+2600:9000:2062:2a00:c:174a:c400:93a1               api.themoviedb.org
+2600:9000:25e8:2e00:e:5373:440:93a1                www.themoviedb.org
+2600:9000:28dc:ba00:16:e4a1:eb00:93a1              auth.themoviedb.org
+2400:52e0:1e02::1327:1                             image.tmdb.org
+2400:52e0:1e02::1327:1                             images.tmdb.org
+2600:9000:28dc:2200:1d:d7f6:39d6:dba1              ia.media-imdb.com
 2a04:4e42:a::272                                   f.media-amazon.com
 2606:4700:20::681a:d7e                             images.fanart.tv
-2606:4700:20::681a:c7e                             fanart.tv
-2606:4700:10::6814:d50                             api.trakt.tv
-2606:4700:10::6814:d50                             trakt.tv
-# Update time: 2026-12-30T01:42:22+08:00
+2606:4700:20::681a:d7e                             fanart.tv
+2606:4700:10::6814:e50                             api.trakt.tv
+2606:4700:10::6814:e50                             trakt.tv
+# Update time: 2026-12-30T10:25:06+08:00
 # IPv4 Update url: https://raw.githubusercontent.com/tangyuanpro/CheckTMDB/refs/heads/main/Tmdb_host_ipv4
 # IPv6 Update url: https://raw.githubusercontent.com/tangyuanpro/CheckTMDB/refs/heads/main/Tmdb_host_ipv6
 # Star me: https://github.com/cnwikee/CheckTMDB
